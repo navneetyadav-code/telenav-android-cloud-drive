@@ -6,6 +6,8 @@ Website: https://telenav.pages.dev/
 
 Download APK: https://telenav.pages.dev/download/TeleNav-V-1.0.0.apk
 
+![TeleNav launch promo](assets/day-01-launch-feed-gemini.png)
+
 ## Why TeleNav
 
 - Fast uploads for Android file transfers.
